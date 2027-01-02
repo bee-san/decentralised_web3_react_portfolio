@@ -30,7 +30,7 @@ const Communities = [
         githubStars: "0 members to 780+",
         description: "My personal Discord, grown from 0 members to 800+",
         coverImg: "beehive.svg",
-        link: "http://discord.skerritt.blog"
+        link: "https://characterdictionary.tokyo/discord"
     },
 
 ]
